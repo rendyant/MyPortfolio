@@ -1,0 +1,179 @@
+<!-- ══════════════════════════════════════════════════
+     PROJECTS.HTML — Featured Projects
+══════════════════════════════════════════════════ -->
+<section id="projects" style="padding: 140px 48px; background: var(--bg-secondary);">
+  <div style="max-width: 1200px; margin: 0 auto;">
+
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px; margin-bottom: 70px;">
+      <div>
+        <div class="section-label" style="margin-bottom: 20px;">// 03 — Projects</div>
+        <h2 style="font-size: clamp(2.5rem, 4vw, 4rem); letter-spacing: -0.04em; line-height: 1.1;">
+          Things I've<br>
+          <span class="gradient-text">built.</span>
+        </h2>
+      </div>
+      <p style="color: var(--text-muted); font-size: 0.85rem; max-width: 280px; line-height: 1.7; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.05em; text-align: right;">
+        A selection of projects ranging from embedded systems to full-stack web applications.
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div style="display: grid; gap: 24px;">
+
+      <!-- Featured project (wide) -->
+      <div class="glass-card project-card-featured" style="border-radius: 16px; padding: 0; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr;">
+        <div class="project-visual-1" style="min-height: 340px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+          <div class="iot-animation">
+            <div class="iot-center">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-1)" stroke-width="1" stroke-linecap="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="var(--accent-1)"/></svg>
+            </div>
+            <div class="pulse-ring r1"></div>
+            <div class="pulse-ring r2"></div>
+            <div class="pulse-ring r3"></div>
+            <!-- Floating nodes -->
+            <div class="iot-node n1">ESP8266</div>
+            <div class="iot-node n2">BLYNK</div>
+            <div class="iot-node n3">SENSOR</div>
+            <div class="iot-node n4">CLOUD</div>
+          </div>
+        </div>
+        <div style="padding: 48px 44px; display: flex; flex-direction: column; justify-content: center;">
+          <div style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.2em; color: var(--accent-1); text-transform: uppercase; margin-bottom: 16px;">Featured Project</div>
+          <h3 style="font-size: 1.8rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 16px; line-height: 1.2;">IoT Monitoring System</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; margin-bottom: 28px; font-weight: 300;">
+            A real-time remote monitoring and control system built with ESP8266, Arduino IDE, and the Blynk platform. Enables wireless sensor data collection and device actuation from any location.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px;">
+            <span class="tag">Arduino IDE</span>
+            <span class="tag">ESP8266</span>
+            <span class="tag">Blynk</span>
+            <span class="tag">C++</span>
+            <span class="tag">IoT</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px; color: var(--accent-1); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500;">
+            <span>View Details</span>
+            <span style="transition: transform 0.3s;">→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two column projects -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+
+        <!-- Project 2 -->
+        <div class="glass-card" style="border-radius: 16px; padding: 36px; position: relative; overflow: hidden;">
+          <div class="project-accent-line" style="background: linear-gradient(90deg, var(--accent-3), transparent);"></div>
+          <div style="margin-bottom: 28px;">
+            <div class="web-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-3)" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.2em; color: var(--accent-3); text-transform: uppercase; margin-bottom: 12px;">Web Development</div>
+          <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.02em;">Web Application</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.75; margin-bottom: 24px; font-weight: 300;">
+            Full-stack web application using PHP, JavaScript and MySQL via XAMPP. Features dynamic data management with a clean, responsive frontend interface.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">PHP</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">XAMPP</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card" style="border-radius: 16px; padding: 36px; position: relative; overflow: hidden;">
+          <div class="project-accent-line" style="background: linear-gradient(90deg, var(--accent-2), transparent);"></div>
+          <div style="margin-bottom: 28px;">
+            <div class="web-icon-wrap" style="background: rgba(167,139,250,0.1);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-2)" stroke-width="1.5" stroke-linecap="round"><path d="M12 22V8M5 12H2a10 10 0 0 0 20 0h-3"/><path d="M12 8a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+            </div>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.2em; color: var(--accent-2); text-transform: uppercase; margin-bottom: 12px;">Research & Innovation</div>
+          <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.02em;">Renewable Energy Innovation</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.75; margin-bottom: 24px; font-weight: 300;">
+            National competition essay exploring waste-to-energy conversion as a sustainable solution for Indonesia's future energy needs and reducing environmental impact.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">Research</span>
+            <span class="tag">Sustainability</span>
+            <span class="tag">Innovation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* IoT animation */
+  .project-visual-1 {
+    background: radial-gradient(circle at center, rgba(108,99,255,0.08), transparent 70%);
+    border-right: 1px solid var(--border);
+  }
+
+  .iot-animation {
+    position: relative;
+    width: 220px; height: 220px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .iot-center {
+    position: relative; z-index: 3;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: rgba(108,99,255,0.1);
+    border: 1px solid var(--border-hover);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 30px rgba(108,99,255,0.2);
+  }
+
+  .pulse-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(108,99,255,0.3);
+    animation: expandRing 3s ease-out infinite;
+  }
+  .r1 { width: 110px; height: 110px; animation-delay: 0s; }
+  .r2 { width: 160px; height: 160px; animation-delay: 1s; }
+  .r3 { width: 210px; height: 210px; animation-delay: 2s; }
+
+  @keyframes expandRing {
+    0% { opacity: 0.6; transform: scale(0.8); }
+    100% { opacity: 0; transform: scale(1); }
+  }
+
+  .iot-node {
+    position: absolute;
+    font-family: var(--font-mono);
+    font-size: 0.55rem;
+    letter-spacing: 0.1em;
+    color: var(--accent-1);
+    background: rgba(13,13,24,0.9);
+    border: 1px solid var(--border-hover);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  .n1 { top: 10px; left: 50%; transform: translateX(-50%); animation: float 5s ease-in-out infinite; }
+  .n2 { right: 0; top: 50%; transform: translateY(-50%); animation: float 6s ease-in-out infinite 1s; }
+  .n3 { bottom: 10px; left: 50%; transform: translateX(-50%); animation: float 7s ease-in-out infinite 0.5s; }
+  .n4 { left: 0; top: 50%; transform: translateY(-50%); animation: float 5.5s ease-in-out infinite 1.5s; }
+
+  .project-accent-line {
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  }
+
+  .web-icon-wrap {
+    width: 56px; height: 56px;
+    border-radius: 12px;
+    background: rgba(56,189,248,0.1);
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  @media (max-width: 900px) {
+    #projects { padding: 80px 24px; }
+    .project-card-featured { grid-template-columns: 1fr !important; }
+    .project-visual-1 { min-height: 220px !important; border-right: none !important; border-bottom: 1px solid var(--border); }
+    #projects > div > div:last-child > div:last-child { grid-template-columns: 1fr !important; }
+  }
+</style>

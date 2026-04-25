@@ -1,0 +1,123 @@
+<!-- ══════════════════════════════════════════════════
+     NAV.HTML — Navigation Component
+══════════════════════════════════════════════════ -->
+<nav id="nav" style="
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 500;
+  padding: 24px 0;
+  transition: padding 0.4s, background 0.4s, border-color 0.4s;
+  border-bottom: 1px solid transparent;
+">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 48px; display: flex; align-items: center; justify-content: space-between;">
+
+    <!-- Logo -->
+    <a href="#hero" style="text-decoration: none;">
+      <div style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; letter-spacing: -0.04em;">
+        <span class="gradient-text">Rendy's Website</span><span style="color: var(--accent-1); font-size: 0.6rem; vertical-align: super; margin-left: 2px;">●</span>
+      </div>
+    </a>
+
+    <!-- Desktop Nav Links -->
+    <div style="display: flex; align-items: center; gap: 40px;" class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#certifications" class="nav-link">Certifications</a>
+      <a href="#contact" class="btn-primary" style="padding: 10px 24px; font-size: 0.8rem;">
+        Contact <span style="font-size: 0.75rem;">→</span>
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button id="hamburger" onclick="toggleMobileMenu()" style="
+      display: none; flex-direction: column; gap: 5px; cursor: none;
+      background: none; border: none; padding: 8px;
+    ">
+      <span class="ham-bar"></span>
+      <span class="ham-bar"></span>
+      <span class="ham-bar"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" style="
+    display: none; padding: 24px 48px 32px;
+    border-top: 1px solid var(--border);
+    background: rgba(5,5,8,0.98);
+    flex-direction: column; gap: 20px;
+  ">
+    <a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+    <a href="#experience" class="mobile-nav-link" onclick="closeMobileMenu()">Experience</a>
+    <a href="#projects" class="mobile-nav-link" onclick="closeMobileMenu()">Projects</a>
+    <a href="#certifications" class="mobile-nav-link" onclick="closeMobileMenu()">Certifications</a>
+    <a href="#contact" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+  </div>
+</nav>
+
+<style>
+  .nav-link {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0;
+    width: 0; height: 1px;
+    background: var(--accent-1);
+    transition: width 0.3s;
+  }
+  .nav-link:hover { color: var(--text-primary); }
+  .nav-link:hover::after { width: 100%; }
+
+  .ham-bar {
+    display: block;
+    width: 24px; height: 1.5px;
+    background: var(--text-primary);
+    transition: transform 0.3s, opacity 0.3s;
+  }
+
+  .mobile-nav-link {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .mobile-nav-link:hover { color: var(--accent-1); }
+
+  #nav.scrolled {
+    padding: 16px 0;
+    background: rgba(5,5,8,0.95);
+    border-color: var(--border);
+    backdrop-filter: blur(20px);
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none !important; }
+    #hamburger { display: flex !important; }
+  }
+</style>
+
+<script>
+  // Scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('nav');
+    if (window.scrollY > 50) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  function toggleMobileMenu() {
+    const m = document.getElementById('mobile-menu');
+    m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+  }
+  function closeMobileMenu() {
+    document.getElementById('mobile-menu').style.display = 'none';
+  }
+</script>
